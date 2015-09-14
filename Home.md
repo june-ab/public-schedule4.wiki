@@ -17,7 +17,7 @@ Material contains technical data of the transmission or video file, such as aspe
 
 To represent a program that is transmitted on a linear channel (for example to be able to generate an Electronic Program Guide), all three structures (Content, Material and Event) are needed. Such a case is called "Schedule operation" and is wrapped by a corresponding <schedule> element in the XML.
 
-To represent a program that is to be published as [[Video On Demand]], only Content and Material are needed. Such a case is called "Publish operation" and is wrapped by a corresponding <publish> element in the XML.
+To represent a program that is to be published as Video On Demand, only Content and Material are needed. Such a case is called "Publish operation" and is wrapped by a corresponding <publish> element in the XML.
 
 ##Versions in summary##
 
@@ -55,6 +55,6 @@ These companies and organisations are known to have integration and support for 
 
 ##Background##
 
-Public Schedule was invented by a joined effort from two of the major TV-channels in Sweden, TV4 and Sveriges Television. The reason behind the effort was the lack of a common standard within this area, that also would enable to exchange information of new demands for the changes in the way of consuming TV. It was also important that this would be kept an open standard, not proprietary to any of the founders, and that the format should evolve over time. Seeking broad acceptance for Public Schedule is also important for enabling it as a standard. TeliaSonera, one of the major distributors in the Nordics, was an early adopter of the standard. When it was time to develop the next version (4) of Public Schedule, TeliaSonera took the lead, and it was also at this time Junewas involved as contributor.
+Public Schedule was invented by a joined effort from two of the major TV-channels in Sweden, TV4 and Sveriges Television. The reason behind the effort was the lack of a common standard within this area, that also would enable to exchange information of new demands for the changes in the way of consuming TV. It was also important that this would be kept an open standard, not proprietary to any of the founders, and that the format should evolve over time. Seeking broad acceptance for Public Schedule is also important for enabling it as a standard. TeliaSonera, one of the major distributors in the Nordics, was an early adopter of the standard. When it was time to develop the next version (4) of Public Schedule, TeliaSonera took the lead, and it was also at this time June was involved as contributor.
 
 When TerracomBoxer, one of the other major distributors in the Nordic decided to support this standard, a decision was made within the supporter group to let the Public Schedule  standard be supervised by an external, independent organization, and they chose June to perform this duty.
