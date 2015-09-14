@@ -1,4 +1,4 @@
-#Welcome to the public-schedule4 wiki!#
+#Welcome to the public-schedule wiki!#
 
 
 ##Introduction##
