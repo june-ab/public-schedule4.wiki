@@ -21,23 +21,23 @@ To represent a program that is to be published as [[Video On Demand]], only Cont
 
 ##Versions in summary##
 
-* Version 2<ref name="v2">[https://github.com/june-ab/public-schedule2/ Version 2]</ref> was the first version that was released in 2010.
+* Version 2 https://github.com/june-ab/public-schedule2/ was the first version that was released in 2010.
 
-* Version 3<ref name="v3">[https://github.com/june-ab/public-schedule3/ Version 3]</ref> was release in 2011 and contained some limited support for metadata structure for episodes of series.
+* Version 3 https://github.com/june-ab/public-schedule3/ was released in 2011 and had some limited support for metadata structure for episodes of series.
 
-* Version 4.0<ref name="v4">[https://github.com/june-ab/public-schedule3/ Version 4]</ref> was released in december 2014 and a much improved structure for series, images, sports metadata and also new demands in rights management, such as network PVRs etc. In may 2015 version 4.1 was released which included better support for genres. 
+* Version 4.0 https://github.com/june-ab/public-schedule3/ was released in december 2014 with a much improved structure for series, images, sports metadata and also new demands in rights management, such as network PVRs etc. In may 2015 version 4.1 was released which included better support for genres. 
 
-==Supporters==
+##Supporters##
 
 These companies and organisations are known to have integration and support for Public Schedule:
 
-===Distributors===
+###Distributors###
 
 * TeliaSonera
 * Canal Digital
 * TerracomBoxer
 
-===Broadcasters=== 
+###Broadcasters###
 
 * Turner Broadcasting System, Nordics
 * Sveriges Television
@@ -46,14 +46,14 @@ These companies and organisations are known to have integration and support for 
 * Horse1
 * HBO Nordic
 
-===Broadcasting systems manufacturers and others===
+###Broadcasting systems manufacturers and others###
 
 * June
 * TT
 * Universum
 * ComSpace
 
-==Background==
+##Background##
 
 Public Schedule was invented by a joined effort from two of the major TV-channels in Sweden, TV4 and Sveriges Television. The reason behind the effort was the lack of a common standard within this area, that also would enable to exchange information of new demands for the changes in the way of consuming TV. It was also important that this would be kept an open standard, not proprietary to any of the founders, and that the format should evolve over time. Seeking broad acceptance for Public Schedule is also important for enabling it as a standard. TeliaSonera, one of the major distributors in the Nordics, was an early adopter of the standard. When it was time to develop the next version (4) of Public Schedule, TeliaSonera took the lead, and it was also at this time Junewas involved as contributor.
 
