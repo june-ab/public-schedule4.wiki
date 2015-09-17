@@ -35,7 +35,7 @@ These companies and organisations are known to have integration and support for 
 
 * TeliaSonera
 * Canal Digital
-* TerracomBoxer
+* Teracom Boxer
 
 ###Broadcasters###
 
