@@ -1,11 +1,11 @@
 **Welcome to the public-schedule wiki!**
 
 
-##Introduction##
+**Introduction**
 
 Public Schedule is an XML format for exchanging data within the TV and broadcasting industry. It's purpuse is to have a common open standard for exhanging information between internal systems at a broadcaster or distributor, as well as exhanging this type of data between organizations. 
 
-##The XML structure in brief##
+**The XML structure in brief**
 
 The XML format of Public Schedule is divided into three different structures, Content, Event and Material.
 
@@ -19,7 +19,7 @@ To represent a program that is transmitted on a linear channel (for example to b
 
 To represent a program that is to be published as Video On Demand, only Content and Material are needed. Such a case is called "Publish operation" and is wrapped by a corresponding `<publish>` element in the XML.
 
-##Versions in summary##
+**Versions in summary**
 
 * Version 2 https://github.com/june-ab/public-schedule2/ was the first version that was released in 2010.
 
@@ -27,17 +27,17 @@ To represent a program that is to be published as Video On Demand, only Content 
 
 * Version 4.0 https://github.com/june-ab/public-schedule4/ was released in december 2014 with a much improved structure for series, images, sports metadata and also new demands in rights management, such as network PVRs etc. In may 2015 version 4.1 was released which included better support for genres. 
 
-##Supporters##
+**Supporters**
 
 These companies and organisations are known to have integration and support for Public Schedule:
 
-###Distributors###
+**Distributors**
 
 * TeliaSonera
 * Canal Digital
 * Teracom Boxer
 
-###Broadcasters###
+**Broadcasters**
 
 * Turner Broadcasting System, Nordics
 * Sveriges Television
@@ -46,14 +46,14 @@ These companies and organisations are known to have integration and support for 
 * Horse1
 * HBO Nordic
 
-###Broadcasting systems manufacturers and others###
+**Broadcasting systems manufacturers and others**
 
 * June
 * TT
 * Universum
 * ComSpace
 
-##Background##
+**Background**
 
 Public Schedule was invented by a joined effort from two of the major TV channels in Sweden, TV4 and Sveriges Television. The reason behind the effort was the lack of a common standard within this area, that also would enable organizations to exchange information and adapt to new demands and changes in the way TV is consumed. It was also important that this would be kept an open standard, not proprietary to any of the founders, and that the format should evolve over time. Seeking broad acceptance for Public Schedule is also important for enabling it as a standard. TeliaSonera, one of the major distributors in the Nordics, was an early adopter of the standard. When it was time to develop the next version (4) of Public Schedule, TeliaSonera took the lead, and it was also at this time June was involved as contributor.
 
